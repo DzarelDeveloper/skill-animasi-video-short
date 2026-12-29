@@ -12,6 +12,17 @@
 
 </div>
 
+## ⚡ Quick Install
+
+```text
+Install dan verifikasi skill animasi dari GitHub berikut,
+termasuk seluruh file pendukungnya.
+
+https://github.com/DzarelDeveloper/skill-animasi-video-short
+
+Setelah berhasil, tanyakan animasi apa yang ingin saya buat.
+```
+
 ## Skill Animasi Video Short
 
 Saat karakter bilang “Kok tombolnya nggak jalan?”, penonton perlu melihat apa yang dia klik. Sorot layar, tahan sejenak saat tidak terjadi apa-apa, lalu potong ke ekspresi bingungnya. Tiga shot itu bisa menjelaskan masalah sebelum narator sempat menyebut kata *bug*.
