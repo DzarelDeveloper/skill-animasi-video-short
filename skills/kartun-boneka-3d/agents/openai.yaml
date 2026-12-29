@@ -1,0 +1,15 @@
+interface:
+  display_name: kartun boneka 3d
+  short_description: Bikin kartun pendek vertikal bergaya boneka kotak 3D (seperti
+    "Capit Hoki" di pasar rakyat) yang mengikuti voice over user, lengkap dengan lip
+    sync, ekspresi, teks, musik, dan efek. Dipakai kalau user minta video kartun 3D
+    boneka kotak, lanjutan Capit Hoki, atau cerita baru dengan gaya itu.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
